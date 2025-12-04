@@ -11,8 +11,8 @@ export function ProfileImage() {
       <Image
         src="/images/profile.jpg"
         alt="Foto de perfil de Júlio Bonckewitz"
-        width={600}
-        height={600}
+        width={400}
+        height={400}
         priority
         quality={100}
         className={`
